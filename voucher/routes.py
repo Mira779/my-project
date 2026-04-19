@@ -30,5 +30,5 @@ def create_voucher():
         
         db.sesion.commit()
         return "Voucher created successfully"
-    return render_template('voucher_form.html', sizes=sizes)
+    return render_template('purchase_voucher.html', sizes=sizes)
     
