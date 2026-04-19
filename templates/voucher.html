@@ -1,0 +1,20 @@
+<h2>Voucher</h2>
+
+<table border="1">
+<tr>
+    <th>Size</th>
+    <th>Viss</th>
+    <th>Price/Kg</th>
+    <th>Total</th>
+</tr>
+{% for item in items %}
+<tr>
+    <td>{{ item.size }}</td>
+    <td>{{ item.viss }}</td>
+    <td>{{ item.price }}</td>
+    <td>{{ item.total }}</td>
+</tr>
+{% endfor %}
+</table>
+<h4>Grand Total Yuan: {{ total }}</h4>
+<h4>Grand Total Kyat: {{ grand_total_kyat }}</h4>
