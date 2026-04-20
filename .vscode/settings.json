@@ -1,3 +1,4 @@
 {
-    "editor.overtypeCursorStyle": "line"
+    "editor.overtypeCursorStyle": "line",
+    "hediet.vscode-drawio.appearance": "dark"
 }
